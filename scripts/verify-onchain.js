@@ -14,7 +14,7 @@
  *   - 0x20913f0c: unknown (returns 64 bytes - possibly an address + uint)
  */
 
-require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
+require('dotenv').configDotenv({ path: require('path').join(__dirname, '..', '.env') });
 const RPC_URL = process.env.RPC_URL_MAINNET;
 
 async function rpcCall(method, params) {

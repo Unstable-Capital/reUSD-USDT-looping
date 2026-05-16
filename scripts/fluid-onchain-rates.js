@@ -77,7 +77,7 @@
  *   node scripts/fluid-onchain-rates.js --snapshot-at 24650000   # historical resolver snapshot
  */
 
-require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
+require('dotenv').configDotenv({ path: require('path').join(__dirname, '..', '.env'), debug: false });
 const RPC_URL = process.env.RPC_URL_MAINNET;
 
 // ── Addresses ──

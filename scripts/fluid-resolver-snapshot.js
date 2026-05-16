@@ -23,7 +23,7 @@
  *   node scripts/fluid-resolver-snapshot.js --json             # JSON output
  */
 
-require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
+require('dotenv').configDotenv({ path: require('path').join(__dirname, '..', '.env') });
 const { execSync } = require('child_process');
 
 const RPC_URL = process.env.RPC_URL_MAINNET;

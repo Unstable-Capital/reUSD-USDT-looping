@@ -10,7 +10,7 @@
  * Outputs NDJSON to data/share-price-events.ndjson
  */
 
-require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
+require('dotenv').configDotenv({ path: require('path').join(__dirname, '..', '.env') });
 const RPC_URL = process.env.RPC_URL_MAINNET;
 const CONTRACT = '0xd1D104a7515989ac82F1AFDa15a23650411b05B8';
 const TOPIC = '0x4a1ac874d2c95dbf06e8751911760755154ef5c49e9ecfd9b5e71a11664a239c';

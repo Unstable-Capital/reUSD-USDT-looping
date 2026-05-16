@@ -6,7 +6,7 @@
  * Outputs NDJSON to data/fluid-dex-swaps.ndjson
  */
 
-require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
+require('dotenv').configDotenv({ path: require('path').join(__dirname, '..', '.env') });
 const { ethers } = require('ethers');
 const fs = require('fs');
 const path = require('path');
